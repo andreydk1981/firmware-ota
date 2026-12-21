@@ -1,6 +1,6 @@
 {
   "prefix": "Artnet-cntrl",
-  "version": "8.3.0",
+  "version": "8.3.1",
   "config": "LEDS2_p5-17_SD_RST12_LSTATE",
   "min_web": "8.1.191",
   "max_web": "",
@@ -11,19 +11,19 @@
   "pioenv": "wt32-eth01-idf-arduino",
   "files": {
     "latest_enc": "Artnet-cntrl_LEDS2_p5-17_SD_RST12_LSTATE_latest.enc",
-    "versioned_enc": "Artnet-cntrl_LEDS2_p5-17_SD_RST12_LSTATE_v8.3.0.enc"
+    "versioned_enc": "Artnet-cntrl_LEDS2_p5-17_SD_RST12_LSTATE_v8.3.1.enc"
   },
   "hashes": {
-    "sha256_versioned_enc": "c15ea4dc4b1ff78d3bb8473ab0cc0af19578432c7810e0d0d36ca5500e1e0aec",
-    "sha256_latest_enc": "c15ea4dc4b1ff78d3bb8473ab0cc0af19578432c7810e0d0d36ca5500e1e0aec"
+    "sha256_versioned_enc": "4fe9e8c2dda4bdac37c7919695a91e79efcd595e3e319153353a219f0809e58a",
+    "sha256_latest_enc": "4fe9e8c2dda4bdac37c7919695a91e79efcd595e3e319153353a219f0809e58a"
   },
   "encryption": {
     "cipher": "AES-256-GCM",
-    "nonce_b64": "BgtTYuRdPsxgOVrL",
+    "nonce_b64": "wo8Dcw2vk4ZC974I",
     "nonce_len": 12,
     "tag_len": 16,
     "format": "nonce||ciphertext||tag",
-    "plain_size": 1271408
+    "plain_size": 1271792
   },
-  "built_at": "2026-12-22T06:56:44"
+  "built_at": "2026-12-22T07:26:21"
 }
