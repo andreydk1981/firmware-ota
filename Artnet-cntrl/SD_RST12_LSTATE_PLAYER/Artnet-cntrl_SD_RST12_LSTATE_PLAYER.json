@@ -1,29 +1,29 @@
 {
   "prefix": "Artnet-cntrl",
-  "version": "8.1.58",
+  "version": "8.3.2",
   "config": "SD_RST12_LSTATE_PLAYER",
-  "min_web": "8.1.13",
+  "min_web": "8.1.191",
   "max_web": "",
   "compat": {
-    "min_web": "8.1.13",
+    "min_web": "8.1.191",
     "max_web": ""
   },
   "pioenv": "wt32-eth01-idf-arduino",
   "files": {
     "latest_enc": "Artnet-cntrl_SD_RST12_LSTATE_PLAYER_latest.enc",
-    "versioned_enc": "Artnet-cntrl_SD_RST12_LSTATE_PLAYER_v8.1.58.enc"
+    "versioned_enc": "Artnet-cntrl_SD_RST12_LSTATE_PLAYER_v8.3.2.enc"
   },
   "hashes": {
-    "sha256_versioned_enc": "0f335bd1d04ce1de802734e1d12732902384c8bb2ebfc8e78630fa5c03085781",
-    "sha256_latest_enc": "0f335bd1d04ce1de802734e1d12732902384c8bb2ebfc8e78630fa5c03085781"
+    "sha256_versioned_enc": "19155e4819b971782b913b74187da897c3c17206f80b62d5a6b5b8b6452346c7",
+    "sha256_latest_enc": "19155e4819b971782b913b74187da897c3c17206f80b62d5a6b5b8b6452346c7"
   },
   "encryption": {
     "cipher": "AES-256-GCM",
-    "nonce_b64": "K+Jj1oJ+HomnfZ27",
+    "nonce_b64": "AbGCpBwgBe3R6xPg",
     "nonce_len": 12,
     "tag_len": 16,
     "format": "nonce||ciphertext||tag",
-    "plain_size": 1131760
+    "plain_size": 1211360
   },
-  "built_at": "2026-09-17T16:58:00"
+  "built_at": "2026-12-22T07:54:33"
 }

@@ -77,10 +77,10 @@
       "max_web": ""
     },
     "SD_RST12_LSTATE_PLAYER": {
-      "path": "Artnet-cntrl/SD_RST12_LSTATE_PLAYER/Artnet-cntrl_SD_RST12_LSTATE_PLAYER_v8.1.58.enc",
-      "size": 1131788,
-      "version": "8.1.58",
-      "min_web": "8.1.13",
+      "path": "Artnet-cntrl/SD_RST12_LSTATE_PLAYER/Artnet-cntrl_SD_RST12_LSTATE_PLAYER_v8.3.2.enc",
+      "size": 1211388,
+      "version": "8.3.2",
+      "min_web": "8.1.191",
       "max_web": ""
     },
     "LEDS4_p32-33-5-17_SD_RST12": {
