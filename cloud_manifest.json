@@ -21,9 +21,9 @@
       "max_web": ""
     },
     "LEDS1_p32": {
-      "path": "Artnet-cntrl/LEDS1_p32/Artnet-cntrl_LEDS1_p32_v8.3.0.enc",
-      "size": 1179500,
-      "version": "8.3.0",
+      "path": "Artnet-cntrl/LEDS1_p32/Artnet-cntrl_LEDS1_p32_v8.3.1.enc",
+      "size": 1179804,
+      "version": "8.3.1",
       "min_web": "8.1.191",
       "max_web": ""
     },
