@@ -35,9 +35,9 @@
       "max_web": ""
     },
     "LEDS3_p32-33-5_RST12_LSTATE": {
-      "path": "Artnet-cntrl/LEDS3_p32-33-5_RST12_LSTATE/Artnet-cntrl_LEDS3_p32-33-5_RST12_LSTATE_v8.3.0.enc",
-      "size": 1208428,
-      "version": "8.3.0",
+      "path": "Artnet-cntrl/LEDS3_p32-33-5_RST12_LSTATE/Artnet-cntrl_LEDS3_p32-33-5_RST12_LSTATE_v8.3.1.enc",
+      "size": 1208748,
+      "version": "8.3.1",
       "min_web": "8.1.191",
       "max_web": ""
     },
