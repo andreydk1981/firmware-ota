@@ -28,9 +28,9 @@
       "max_web": ""
     },
     "LEDS2_p5-17_SD_RST12_LSTATE": {
-      "path": "Artnet-cntrl/LEDS2_p5-17_SD_RST12_LSTATE/Artnet-cntrl_LEDS2_p5-17_SD_RST12_LSTATE_v8.3.1.enc",
-      "size": 1271820,
-      "version": "8.3.1",
+      "path": "Artnet-cntrl/LEDS2_p5-17_SD_RST12_LSTATE/Artnet-cntrl_LEDS2_p5-17_SD_RST12_LSTATE_v8.3.2.enc",
+      "size": 1275196,
+      "version": "8.3.2",
       "min_web": "8.1.191",
       "max_web": ""
     },
