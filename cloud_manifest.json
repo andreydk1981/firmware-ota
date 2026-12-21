@@ -42,9 +42,9 @@
       "max_web": ""
     },
     "LEDS4_p32-33-5-17_RST12_LSTATE": {
-      "path": "Artnet-cntrl/LEDS4_p32-33-5-17_RST12_LSTATE/Artnet-cntrl_LEDS4_p32-33-5-17_RST12_LSTATE_v8.3.0.enc",
-      "size": 1225692,
-      "version": "8.3.0",
+      "path": "Artnet-cntrl/LEDS4_p32-33-5-17_RST12_LSTATE/Artnet-cntrl_LEDS4_p32-33-5-17_RST12_LSTATE_v8.3.1.enc",
+      "size": 1225996,
+      "version": "8.3.1",
       "min_web": "8.1.191",
       "max_web": ""
     },
@@ -84,9 +84,9 @@
       "max_web": ""
     },
     "LEDS4_p32-33-5-17_SD_RST12": {
-      "path": "Artnet-cntrl/LEDS4_p32-33-5-17_SD_RST12/Artnet-cntrl_LEDS4_p32-33-5-17_SD_RST12_v8.3.0.enc",
-      "size": 1306988,
-      "version": "8.3.0",
+      "path": "Artnet-cntrl/LEDS4_p32-33-5-17_SD_RST12/Artnet-cntrl_LEDS4_p32-33-5-17_SD_RST12_v8.3.1.enc",
+      "size": 1307340,
+      "version": "8.3.1",
       "min_web": "8.1.191",
       "max_web": ""
     },
