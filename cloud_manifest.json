@@ -96,6 +96,13 @@
       "version": "8.3.2",
       "min_web": "8.1.191",
       "max_web": ""
+    },
+    "SD_RST12_LSTATE_PLAYER_AREC56": {
+      "path": "Artnet-cntrl/SD_RST12_LSTATE_PLAYER_AREC56/Artnet-cntrl_SD_RST12_LSTATE_PLAYER_AREC56_v8.3.2.enc",
+      "size": 1223340,
+      "version": "8.3.2",
+      "min_web": "8.1.191",
+      "max_web": ""
     }
   },
   "Radar-Tracker": {
