@@ -1,6 +1,6 @@
 {
   "prefix": "Artnet-cntrl",
-  "version": "8.3.0",
+  "version": "8.3.1",
   "config": "DMXRMT2_p32-33_RST12_DTERM_LSTATE",
   "min_web": "8.1.191",
   "max_web": "",
@@ -11,19 +11,19 @@
   "pioenv": "wt32-eth01-idf-arduino",
   "files": {
     "latest_enc": "Artnet-cntrl_DMXRMT2_p32-33_RST12_DTERM_LSTATE_latest.enc",
-    "versioned_enc": "Artnet-cntrl_DMXRMT2_p32-33_RST12_DTERM_LSTATE_v8.3.0.enc"
+    "versioned_enc": "Artnet-cntrl_DMXRMT2_p32-33_RST12_DTERM_LSTATE_v8.3.1.enc"
   },
   "hashes": {
-    "sha256_versioned_enc": "e2b4817a6e475569c24a33e2022fd53c343190211149129a327e43750e3b6a57",
-    "sha256_latest_enc": "e2b4817a6e475569c24a33e2022fd53c343190211149129a327e43750e3b6a57"
+    "sha256_versioned_enc": "5be3b7beb17218598f751ed76bacdcefb162a700ce7edce6efa4b62ab54b41b6",
+    "sha256_latest_enc": "5be3b7beb17218598f751ed76bacdcefb162a700ce7edce6efa4b62ab54b41b6"
   },
   "encryption": {
     "cipher": "AES-256-GCM",
-    "nonce_b64": "dGTo1ua7YURH6X7Q",
+    "nonce_b64": "pEng31eQ9hORqa4J",
     "nonce_len": 12,
     "tag_len": 16,
     "format": "nonce||ciphertext||tag",
-    "plain_size": 1168992
+    "plain_size": 1169296
   },
-  "built_at": "2026-12-21T22:27:50"
+  "built_at": "2026-12-22T07:24:05"
 }

@@ -3,7 +3,7 @@
     "web_version": "8.2.0",
     "web_path": "Artnet-cntrl/web/Artnet-cntrl_web_v8.2.0.bin",
     "web_size": 983040,
-    "fw_version": "8.3.0",
+    "fw_version": "8.3.1",
     "SD_RST12_LSTATE_PLAYER_AREC48": {
       "path": "Artnet-cntrl/SD_RST12_LSTATE_PLAYER_AREC48/Artnet-cntrl_SD_RST12_LSTATE_PLAYER_AREC48_v8.1.58.enc",
       "size": 1144572,
@@ -14,9 +14,9 @@
     "web_min_fw": "8.2.58",
     "web_max_fw": "",
     "DMXRMT2_p32-33_RST12_DTERM_LSTATE": {
-      "path": "Artnet-cntrl/DMXRMT2_p32-33_RST12_DTERM_LSTATE/Artnet-cntrl_DMXRMT2_p32-33_RST12_DTERM_LSTATE_v8.3.0.enc",
-      "size": 1169020,
-      "version": "8.3.0",
+      "path": "Artnet-cntrl/DMXRMT2_p32-33_RST12_DTERM_LSTATE/Artnet-cntrl_DMXRMT2_p32-33_RST12_DTERM_LSTATE_v8.3.1.enc",
+      "size": 1169324,
+      "version": "8.3.1",
       "min_web": "8.1.191",
       "max_web": ""
     },
