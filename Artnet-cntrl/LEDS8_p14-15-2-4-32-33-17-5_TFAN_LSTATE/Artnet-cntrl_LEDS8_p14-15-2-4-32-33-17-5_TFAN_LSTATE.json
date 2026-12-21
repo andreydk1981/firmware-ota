@@ -1,6 +1,6 @@
 {
   "prefix": "Artnet-cntrl",
-  "version": "8.3.1",
+  "version": "8.3.2",
   "config": "LEDS8_p14-15-2-4-32-33-17-5_TFAN_LSTATE",
   "min_web": "8.1.191",
   "max_web": "",
@@ -11,19 +11,19 @@
   "pioenv": "wt32-eth01-idf-arduino",
   "files": {
     "latest_enc": "Artnet-cntrl_LEDS8_p14-15-2-4-32-33-17-5_TFAN_LSTATE_latest.enc",
-    "versioned_enc": "Artnet-cntrl_LEDS8_p14-15-2-4-32-33-17-5_TFAN_LSTATE_v8.3.1.enc"
+    "versioned_enc": "Artnet-cntrl_LEDS8_p14-15-2-4-32-33-17-5_TFAN_LSTATE_v8.3.2.enc"
   },
   "hashes": {
-    "sha256_versioned_enc": "b012658ac4c544e2eff60cb6ac77821c707e82cf56a4ccd97e3e6f98a693ec3a",
-    "sha256_latest_enc": "b012658ac4c544e2eff60cb6ac77821c707e82cf56a4ccd97e3e6f98a693ec3a"
+    "sha256_versioned_enc": "12a039aad400fca30ab4c8be6d84ab941ebacab40a9d7e03a03f2789061aace5",
+    "sha256_latest_enc": "12a039aad400fca30ab4c8be6d84ab941ebacab40a9d7e03a03f2789061aace5"
   },
   "encryption": {
     "cipher": "AES-256-GCM",
-    "nonce_b64": "Q60zqeQvPkz6ih63",
+    "nonce_b64": "MvV6PrM9Jas6sKA8",
     "nonce_len": 12,
     "tag_len": 16,
     "format": "nonce||ciphertext||tag",
-    "plain_size": 1274096
+    "plain_size": 1277488
   },
-  "built_at": "2026-12-22T07:31:58"
+  "built_at": "2026-12-22T07:50:19"
 }
