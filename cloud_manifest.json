@@ -70,10 +70,10 @@
       "max_web": ""
     },
     "SD_DMXRMT2_p32-33_RST12_DTERM_LSTATE": {
-      "path": "Artnet-cntrl/SD_DMXRMT2_p32-33_RST12_DTERM_LSTATE/Artnet-cntrl_SD_DMXRMT2_p32-33_RST12_DTERM_LSTATE_v8.1.58.enc",
-      "size": 1151644,
-      "version": "8.1.58",
-      "min_web": "8.1.13",
+      "path": "Artnet-cntrl/SD_DMXRMT2_p32-33_RST12_DTERM_LSTATE/Artnet-cntrl_SD_DMXRMT2_p32-33_RST12_DTERM_LSTATE_v8.3.2.enc",
+      "size": 1253660,
+      "version": "8.3.2",
+      "min_web": "8.1.191",
       "max_web": ""
     },
     "SD_RST12_LSTATE_PLAYER": {
