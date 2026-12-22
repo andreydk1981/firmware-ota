@@ -106,20 +106,58 @@
     }
   },
   "Radar-Tracker": {
-    "web_version": "2.3.0",
-    "web_path": "Radar-Tracker/web/Radar-Tracker_web_v2.3.0.bin",
+    "web_version": "2.3.14",
+    "web_path": "Radar-Tracker/web/Radar-Tracker_web_v2.3.14.bin",
     "web_size": 983040,
     "3TRG": {
       "path": "Radar-Tracker/3TRG/Radar-Tracker_3TRG_v3.2.0.enc",
       "size": 1193788,
       "version": "3.2.0"
     },
-    "fw_version": "3.2.0",
+    "fw_version": "3.2.45",
     "SHT3X": {
       "path": "Radar-Tracker/SHT3X/Radar-Tracker_SHT3X_v3.2.0.enc",
       "size": 1176332,
       "version": "3.2.0"
-    }
+    },
+    "3TRG_QIO80": {
+      "path": "Radar-Tracker/3TRG_QIO80/Radar-Tracker_3TRG_QIO80_v3.2.45.enc",
+      "size": 1247180,
+      "version": "3.2.45",
+      "sensor": "3TRG",
+      "flash_profile": "QIO80",
+      "min_web": "0.0.0",
+      "max_web": ""
+    },
+    "SHT3X_QIO80": {
+      "path": "Radar-Tracker/SHT3X_QIO80/Radar-Tracker_SHT3X_QIO80_v3.2.45.enc",
+      "size": 1227516,
+      "version": "3.2.45",
+      "sensor": "SHT3X",
+      "flash_profile": "QIO80",
+      "min_web": "0.0.0",
+      "max_web": ""
+    },
+    "3TRG_DIO40": {
+      "path": "Radar-Tracker/3TRG_DIO40/Radar-Tracker_3TRG_DIO40_v3.2.45.enc",
+      "size": 1265884,
+      "version": "3.2.45",
+      "sensor": "3TRG",
+      "flash_profile": "DIO40",
+      "min_web": "0.0.0",
+      "max_web": ""
+    },
+    "SHT3X_DIO40": {
+      "path": "Radar-Tracker/SHT3X_DIO40/Radar-Tracker_SHT3X_DIO40_v3.2.45.enc",
+      "size": 1246220,
+      "version": "3.2.45",
+      "sensor": "SHT3X",
+      "flash_profile": "DIO40",
+      "min_web": "0.0.0",
+      "max_web": ""
+    },
+    "web_min_fw": "3.2.30",
+    "web_max_fw": ""
   },
   "Relay-cntrl": {
     "web_version": "3.1.1",
