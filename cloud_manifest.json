@@ -160,8 +160,10 @@
     "web_max_fw": ""
   },
   "Relay-cntrl": {
-    "web_version": "3.1.1",
-    "web_path": "Relay-cntrl/web/Relay-cntrl_web_v3.1.1.bin",
-    "web_size": 983040
+    "web_version": "3.3.21",
+    "web_path": "Relay-cntrl/web/Relay-cntrl_web_v3.3.21.bin",
+    "web_size": 983040,
+    "web_min_fw": "3.3.49",
+    "web_max_fw": ""
   }
 }
