@@ -179,6 +179,13 @@
       "version": "3.3.58",
       "min_web": "0.0.0",
       "max_web": ""
+    },
+    "RLY4_p2-4-14-15_SLED_p1_TFAN_p12_RTC_p32-33": {
+      "path": "Relay-cntrl/RLY4_p2-4-14-15_SLED_p1_TFAN_p12_RTC_p32-33/Relay-cntrl_RLY4_p2-4-14-15_SLED_p1_TFAN_p12_RTC_p32-33_v3.3.58.enc",
+      "size": 1204956,
+      "version": "3.3.58",
+      "min_web": "0.0.0",
+      "max_web": ""
     }
   }
 }
