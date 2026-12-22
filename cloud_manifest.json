@@ -164,6 +164,14 @@
     "web_path": "Relay-cntrl/web/Relay-cntrl_web_v3.3.21.bin",
     "web_size": 983040,
     "web_min_fw": "3.3.49",
-    "web_max_fw": ""
+    "web_max_fw": "",
+    "RLY4_p2-4-14-15_SERIAL_TFAN_p12_RTC_p32-33": {
+      "path": "Relay-cntrl/RLY4_p2-4-14-15_SERIAL_TFAN_p12_RTC_p32-33/Relay-cntrl_RLY4_p2-4-14-15_SERIAL_TFAN_p12_RTC_p32-33_v3.3.58.enc",
+      "size": 1198396,
+      "version": "3.3.58",
+      "min_web": "0.0.0",
+      "max_web": ""
+    },
+    "fw_version": "3.3.58"
   }
 }
