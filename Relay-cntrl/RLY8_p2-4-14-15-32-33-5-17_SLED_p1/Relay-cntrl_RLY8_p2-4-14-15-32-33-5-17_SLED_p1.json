@@ -1,0 +1,29 @@
+{
+  "prefix": "Relay-cntrl",
+  "version": "3.3.58",
+  "config": "RLY8_p2-4-14-15-32-33-5-17_SLED_p1",
+  "min_web": "0.0.0",
+  "max_web": "",
+  "compat": {
+    "min_web": "0.0.0",
+    "max_web": ""
+  },
+  "pioenv": "wt32-eth01",
+  "files": {
+    "latest_enc": "Relay-cntrl_RLY8_p2-4-14-15-32-33-5-17_SLED_p1_latest.enc",
+    "versioned_enc": "Relay-cntrl_RLY8_p2-4-14-15-32-33-5-17_SLED_p1_v3.3.58.enc"
+  },
+  "hashes": {
+    "sha256_versioned_enc": "c2ab4012db0dab47bbb524f9d8146b257f2c56363a62b424a6f4da3cdae39bfb",
+    "sha256_latest_enc": "c2ab4012db0dab47bbb524f9d8146b257f2c56363a62b424a6f4da3cdae39bfb"
+  },
+  "encryption": {
+    "cipher": "AES-256-GCM",
+    "nonce_b64": "6EcJV78JYKDKaPdB",
+    "nonce_len": 12,
+    "tag_len": 16,
+    "format": "nonce||ciphertext||tag",
+    "plain_size": 1170240
+  },
+  "built_at": "2026-12-22T17:43:10"
+}

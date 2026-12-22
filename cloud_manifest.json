@@ -186,6 +186,13 @@
       "version": "3.3.58",
       "min_web": "0.0.0",
       "max_web": ""
+    },
+    "RLY8_p2-4-14-15-32-33-5-17_SLED_p1": {
+      "path": "Relay-cntrl/RLY8_p2-4-14-15-32-33-5-17_SLED_p1/Relay-cntrl_RLY8_p2-4-14-15-32-33-5-17_SLED_p1_v3.3.58.enc",
+      "size": 1170268,
+      "version": "3.3.58",
+      "min_web": "0.0.0",
+      "max_web": ""
     }
   }
 }
